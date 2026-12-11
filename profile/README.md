@@ -1,4 +1,6 @@
-# 30 days ago, Microsf.. We made The Copilot Fusion
+# 30 days ago, Microsft.. "We made The Copilot Fusion"
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/96a529a0-c757-43ee-bb3b-b52fdcf30d68" />
+
 
 
 https://github.com/user-attachments/assets/54fbe069-ec13-4f86-9572-2d7ed6e14255
